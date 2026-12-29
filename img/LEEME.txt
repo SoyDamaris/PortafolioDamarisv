@@ -1,0 +1,6 @@
+Guarda aquí tus fotos reales:
+- foto.jpg                    → tu retrato
+- proyecto-gc-services.png    → captura del sistema de GC Services
+- proyecto1.jpg / proyecto2.jpg → capturas de otros trabajos
+
+Si todavía no tienes las fotos, el sitio usa las imágenes de muestra.

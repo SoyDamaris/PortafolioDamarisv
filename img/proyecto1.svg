@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600">
+  <rect width="960" height="600" fill="#efe8de"/>
+  <rect x="48" y="42" width="864" height="516" rx="18" fill="#f7f3ed"/>
+  <rect x="48" y="42" width="864" height="54" rx="18" fill="#1c1815"/>
+  <circle cx="78" cy="69" r="6" fill="#c4b8a8"/>
+  <circle cx="98" cy="69" r="6" fill="#c4b8a8"/>
+  <circle cx="118" cy="69" r="6" fill="#c4b8a8"/>
+  <text x="80" y="180" font-family="Georgia, serif" font-size="54" fill="#1c1815">Atelier</text>
+  <text x="80" y="230" font-family="Georgia, serif" font-size="22" fill="#6d6258">Sitio de marca y reservas</text>
+  <rect x="80" y="270" width="160" height="42" rx="21" fill="#1c1815"/>
+  <rect x="80" y="350" width="240" height="140" rx="12" fill="#d9cfc2"/>
+  <rect x="340" y="350" width="240" height="140" rx="12" fill="#c4b8a8"/>
+  <rect x="600" y="350" width="240" height="140" rx="12" fill="#3d342e"/>
+</svg>

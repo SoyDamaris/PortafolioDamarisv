@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 800" role="img" aria-label="Foto de perfil pendiente">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#d9cfc2"/>
+      <stop offset="1" stop-color="#b7a898"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="800" fill="url(#g)"/>
+  <circle cx="320" cy="290" r="92" fill="#efe8de"/>
+  <path d="M150 690c18-128 86-188 170-188s152 60 170 188" fill="#efe8de"/>
+  <text x="320" y="760" text-anchor="middle" font-family="Georgia, serif" font-size="28" fill="#3d342e">Tu foto</text>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600">
+  <rect width="960" height="600" fill="#e7dfd4"/>
+  <rect x="90" y="70" width="360" height="460" rx="28" fill="#1c1815"/>
+  <rect x="118" y="118" width="304" height="364" rx="16" fill="#f7f3ed"/>
+  <text x="150" y="190" font-family="Georgia, serif" font-size="32" fill="#1c1815">Panel</text>
+  <rect x="150" y="220" width="240" height="18" rx="9" fill="#d9cfc2"/>
+  <rect x="150" y="256" width="180" height="18" rx="9" fill="#c4b8a8"/>
+  <rect x="150" y="310" width="240" height="120" rx="12" fill="#3d342e"/>
+  <text x="500" y="220" font-family="Georgia, serif" font-size="46" fill="#1c1815">Flujo</text>
+  <text x="500" y="270" font-family="Arial, sans-serif" font-size="20" fill="#5c534c">Automatización de ventas</text>
+  <rect x="500" y="310" width="300" height="16" rx="8" fill="#b7a898"/>
+  <rect x="500" y="346" width="240" height="16" rx="8" fill="#c4b8a8"/>
+  <rect x="500" y="382" width="280" height="16" rx="8" fill="#d9cfc2"/>
+</svg>
